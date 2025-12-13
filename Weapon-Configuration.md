@@ -3,7 +3,7 @@
 Each weapon is defined in a `.yml` file.
 
 ## Basic example
-ak-74.yml
+
 weapon:
   name: "ak-74"
 
@@ -30,6 +30,7 @@ weapon:
     reload-time: 2.5
   
   # Combat settings
+
   combat:
     damage: 6
     
@@ -48,6 +49,7 @@ weapon:
     
     range: 100
   
+# Sounds:
 
   sounds:
     shoot: "ak74.shoot"
