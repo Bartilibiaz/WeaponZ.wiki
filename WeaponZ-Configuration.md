@@ -1,1 +1,1 @@
-# WeaponZ Configuration
+# WeaponZ Configuration (YAML)
