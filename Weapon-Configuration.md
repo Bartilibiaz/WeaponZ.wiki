@@ -29,7 +29,7 @@ weapon:
     
     reload-time: 2.5
   
-  # Combat settings
+  ## Combat settings
 
   combat:
     damage: 6
@@ -49,7 +49,7 @@ weapon:
     
     range: 100
   
-# Sounds:
+## Sounds:
 
   sounds:
     shoot: "ak74.shoot"
