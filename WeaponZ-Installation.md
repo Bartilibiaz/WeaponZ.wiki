@@ -42,12 +42,6 @@ Download WeaponZ.jar
 
 Move the file into the plugins/ directory:
 
-server/
- ├─ plugins/
- │   └─ WeaponZ.jar
- ├─ paper-1.21.4.jar
- └─ server.properties
-
 Start or restart the server
 
 If the plugin loads correctly, you should see something like:
@@ -57,12 +51,6 @@ If the plugin loads correctly, you should see something like:
 ## Step 3 – First Startup & File Generation
 
 On first startup, WeaponZ will generate its default folders and files:
-
-plugins/
- └─ WeaponZ/
-     ├─ weapons/
-     │   └─ example_weapon.yml
-     └─ config.yml
 
 > Do not delete these files unless you know what you are doing.
 
