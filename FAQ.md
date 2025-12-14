@@ -13,7 +13,7 @@ Java 21
 
 Other versions or server software (Spigot, forks) are not supported.
 
-❓ Does WeaponZ require a resource pack?
+### ❓ Does WeaponZ require a resource pack?
 
 Yes.
 WeaponZ relies on Custom Model Data (CMD) for weapon identification and visuals.
@@ -24,7 +24,7 @@ Weapons will function
 
 Models will look like normal items
 
-❓ Does WeaponZ use NBT or PersistentDataContainer?
+### ❓ Does WeaponZ use NBT or PersistentDataContainer?
 
 No.
 
@@ -42,8 +42,8 @@ Item name prefixes
 
 This improves performance and compatibility.
 
-Combat & Damage
-❓ Why do weapons ignore vanilla damage cooldown?
+## Combat & Damage
+### ❓ Why do weapons ignore vanilla damage cooldown?
 
 WeaponZ intentionally disables:
 
@@ -61,7 +61,7 @@ Consistent damage per bullet
 
 FPS-style combat
 
-❓ Why do some bullets not deal damage?
+### ❓ Why do some bullets not deal damage?
 
 Common reasons:
 
@@ -73,11 +73,11 @@ Another plugin modifies combat events
 
 Incorrect weapon CMD
 
-❓ Do explosions damage blocks?
+### ❓ Do explosions damage blocks?
 
 No.
 
-WeaponZ explosions:
+### WeaponZ explosions:
 
 Do not break blocks
 
@@ -85,8 +85,8 @@ Do not create fire
 
 Are safe for survival worlds
 
-Recoil
-❓ Why does recoil not move the player?
+## Recoil
+### ❓ Why does recoil not move the player?
 
 Recoil is camera-only by design.
 
@@ -98,18 +98,18 @@ Block placement issues
 
 Unwanted player displacement
 
-❓ Can I disable recoil?
+### ❓ Can I disable recoil?
 
 Yes.
 
 Set recoil values to zero:
-
+```yalm
 recoil:
   vertical: 0.0
   horizontal: 0.0
-
-Controls
-❓ Why can’t I break or place blocks?
+```
+## Controls
+### ❓ Why can’t I break or place blocks?
 
 This usually happens when PlayerInteractEvent is cancelled too early.
 
