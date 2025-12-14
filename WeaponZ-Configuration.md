@@ -27,3 +27,23 @@ weapon:
     
     reload-time: 2.5
 ```
+## Combat
+```yalm
+  combat:
+    damage: 6
+    
+    recoil:
+      vertical-base: 0.4        
+      vertical-growth: 0.05     
+      horizontal-base: 1.5      
+      horizontal-growth: 0.15   
+      reset-time-ms: 300
+ 
+    spread-normal: 0.25
+    
+    spread-scoped: 0.08    
+
+    fire-rate: 0.1
+    
+    range: 100
+```
