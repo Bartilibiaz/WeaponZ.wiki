@@ -59,11 +59,7 @@ Explosions use:
 
 Custom particles
 
-No terrain damage
-
-No fire
-
-No block griefing
+Custom Sounds
 
 Safe for:
 
@@ -94,7 +90,7 @@ weapon:
 ```
 Notes & Limitations
 
-Explosions do not break blocks
+Explosions do not break blocks (if you have ```yalm destroy-blocks: false ```)
 
 Damage is fully controlled by YML
 
