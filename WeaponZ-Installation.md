@@ -16,8 +16,8 @@ Operating System: Windows / Linux / macOS
 
 Permissions: Access to server files and console
 
-⚠️ WeaponZ relies on Paper-specific behavior and advanced event handling.
-Using Spigot or forks may cause unexpected issues.
+>⚠️ WeaponZ relies on Paper-specific behavior and advanced event handling.
+>Using Spigot or forks may cause unexpected issues.
 
 ## Step 1 – Download Paper 1.21.4
 
