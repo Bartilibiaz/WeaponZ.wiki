@@ -33,9 +33,9 @@ java -jar paper-1.21.4.jar
 
 
 Accept the EULA in eula.txt:
-
+```text
 eula=true
-
+```
 ## Step 2 – Install WeaponZ
 
 Download WeaponZ.jar
@@ -47,7 +47,6 @@ server/
  │   └─ WeaponZ.jar
  ├─ paper-1.21.4.jar
  └─ server.properties
-
 
 Start or restart the server
 
@@ -63,11 +62,9 @@ plugins/
  └─ WeaponZ/
      ├─ weapons/
      │   └─ example_weapon.yml
-     ├─ config.yml
-     └─ data/
+     └─ config.yml
 
-
-Do not delete these files unless you know what you are doing.
+> Do not delete these files unless you know what you are doing.
 
 ## Step 4 – Resource Pack (Required)
 
@@ -79,14 +76,22 @@ A resource pack
 
 Proper custom_model_data values matching your weapon .yml files
 
-Example:
-model:
-  mainhand-cmd: 101
-  offhand-cmd: 102
+**Example:**
+```yalm
+mainhand:
+    type: "WARPED_FUNGUS_ON_A_STICK"
 
+    custom-model-data: 10
+  
+  # Konfiguracja drugiej ręki (offhand)
+  offhand:
+    type: "WARPED_FUNGUS_ON_A_STICK"
 
-⚠️ Without a resource pack, weapons will work mechanically
-but will look like normal items.
+    custom-model-data: 10
+```
+
+>⚠️ Without a resource pack, weapons will work mechanically
+>but will look like normal items.
 
 ## Step 5 – Server Settings (Recommended)
 
