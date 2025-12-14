@@ -8,6 +8,5 @@ This wiki contains:
 - Shooting system
 - Recoil & camera effects
 - Explosions
-- API & internal structure
 
 ➡️ Use the sidebar to navigate.
