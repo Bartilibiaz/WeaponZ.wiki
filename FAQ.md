@@ -225,7 +225,7 @@ plugins/WeaponZ/weapons/
 
 No recompilation required.
 
-❓ Is WeaponZ open-source?
+### ❓ Is WeaponZ open-source?
 
 If published on GitHub:
 
@@ -236,7 +236,7 @@ Pull requests are welcome
 Documentation contributions are encouraged
 
 Troubleshooting
-❓ Weapons don’t shoot at all
+### ❓ Weapons don’t shoot at all
 
 Check:
 
@@ -258,8 +258,8 @@ explosion.damage is set
 
 Explosion radius is greater than 0
 
-Support
-❓ Where can I report bugs or request features?
+## Support
+### ❓ Where can I report bugs or request features?
 
 Use:
 
@@ -275,7 +275,7 @@ Console logs
 
 Final Notes
 
-WeaponZ is designed to feel:
+## WeaponZ is designed to feel:
 
 Modern
 
