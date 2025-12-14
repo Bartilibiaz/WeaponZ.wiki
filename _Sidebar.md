@@ -4,6 +4,4 @@
 - [Shooting System](Shooting-System)
 - [Recoil System](Recoil-System)
 - [Explosions](Explosions)
-- [Knockback System](Knockback-System)
-- [API](API)
 - [FAQ](FAQ)
