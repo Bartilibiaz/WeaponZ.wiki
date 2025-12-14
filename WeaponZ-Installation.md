@@ -55,7 +55,7 @@ If the plugin loads correctly, you should see something like:
 
 [WeaponZ] WeaponZ enabled
 
-Step 3 – First Startup & File Generation
+## Step 3 – First Startup & File Generation
 
 On first startup, WeaponZ will generate its default folders and files:
 
@@ -69,7 +69,7 @@ plugins/
 
 Do not delete these files unless you know what you are doing.
 
-Step 4 – Resource Pack (Required)
+## Step 4 – Resource Pack (Required)
 
 WeaponZ uses Custom Model Data (CMD) for weapon models.
 
@@ -88,7 +88,7 @@ model:
 ⚠️ Without a resource pack, weapons will work mechanically
 but will look like normal items.
 
-Step 5 – Server Settings (Recommended)
+## Step 5 – Server Settings (Recommended)
 
 Edit server.properties:
 
@@ -101,7 +101,7 @@ Do not use aggressive anti-cheat
 
 Disable plugins that modify combat or knockback
 
-Step 6 – Reloading Weapons
+## Step 6 – Reloading Weapons
 
 After editing weapon configuration files:
 
@@ -114,7 +114,7 @@ If supported:
 
 ⚠️ Hot reload is not guaranteed for all systems (raycast, recoil, explosion logic).
 
-Step 7 – Verifying Installation
+## Step 7 – Verifying Installation
 
 To verify that WeaponZ works correctly:
 
