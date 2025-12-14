@@ -117,7 +117,7 @@ This usually happens when PlayerInteractEvent is cancelled too early.
 
 event.setCancelled(true);
 
-❓ Can I disable right-click shooting?
+### ❓ Can I disable right-click shooting?
 
 Yes.
 
@@ -128,17 +128,16 @@ weapon:
 
 This disables full-auto for that weapon.
 
-Configuration
-❓ Do I need to restart the server after editing weapons?
+## Configuration
+### ❓ Do I need to restart the server after editing weapons?
 
-Recommended: Yes
+Recommended: No
 
-/restart
+For every edit in YALM file use:
+/weapons reload
 
 
-Some systems (raycast, recoil, explosions) are not guaranteed to reload safely.
-
-❓ Can each weapon have different recoil and sounds?
+### ❓ Can each weapon have different recoil and sounds?
 
 Yes.
 
@@ -152,8 +151,8 @@ Per-weapon explosion behavior
 
 All controlled via YML.
 
-Performance
-❓ Is WeaponZ optimized?
+## Performance
+### ❓ Is WeaponZ optimized?
 
 Yes.
 
@@ -173,7 +172,7 @@ Minigames
 
 Survival with custom combat
 
-❓ Can WeaponZ cause lag?
+### ❓ Can WeaponZ cause lag?
 
 Under normal use: No
 
@@ -185,8 +184,8 @@ Extremely long raycast ranges are used
 
 Too many particles are spawned
 
-Compatibility
-❓ Is WeaponZ compatible with anti-cheat plugins?
+## Compatibility
+### ❓ Is WeaponZ compatible with anti-cheat plugins?
 
 Mostly yes.
 
@@ -200,7 +199,7 @@ Uses server-side logic
 
 However, very strict anti-cheats may need exceptions.
 
-❓ Can I use WeaponZ with other combat plugins?
+### ❓ Can I use WeaponZ with other combat plugins?
 
 Not recommended.
 
@@ -214,8 +213,8 @@ Invulnerability frames
 
 may conflict with WeaponZ.
 
-Development
-❓ Can I add my own weapons?
+## Development
+### ❓ Can I add my own weapons?
 
 Yes.
 
