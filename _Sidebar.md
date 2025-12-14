@@ -1,6 +1,6 @@
 - [Home](Home)
-- [WeaponZ Installation](WeaponZ Installation)
-- [Weapon Configuration](Weapon-Configuration)
+- [WeaponZ Installation](WeaponZ-Installation)
+- [WeaponZ Configuration](Weapon-Configuration)
 - [Shooting System](Shooting-System)
 - [Recoil System](Recoil-System)
 - [Explosions](Explosions)
