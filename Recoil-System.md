@@ -95,11 +95,11 @@ No Movement Interference
 
 The recoil system:
 
-❌ Does NOT use velocity
+>❌ Does NOT use velocity
 
-❌ Does NOT teleport the player
+>❌ Does NOT teleport the player
 
-❌ Does NOT interfere with walking or jumping
+>❌ Does NOT interfere with walking or jumping
 
 This ensures:
 
@@ -117,11 +117,11 @@ Vanilla-like movement
 ✔ Full-auto & single-shot
 
 Common Mistakes
-❌ Too much vertical recoil
+>❌ Too much vertical recoil
 
-Lower the vertical value.
+>❌ Lower the vertical value.
 
-❌ Weapon feels unstable
+>❌ Weapon feels unstable
 
 Reduce horizontal or increase smoothness.
 
