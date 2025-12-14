@@ -47,3 +47,13 @@ weapon:
     
     range: 100
 ```
+## Sounds
+```yalm 
+  sounds:
+
+    shoot: "ak74.shoot"
+
+    reload: "entity.armor_stand.place"
+
+    empty: "entity.item.break"
+```
