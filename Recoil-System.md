@@ -123,8 +123,6 @@ Common Mistakes
 
 >❌ Weapon feels unstable
 
-Reduce horizontal or increase smoothness.
+>❌Reduce horizontal or increase smoothness.
 
-❌ Camera snaps too hard
-
-Increase smoothness.
+>❌ Camera snaps too hard
