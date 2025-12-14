@@ -106,6 +106,7 @@ Vanilla sounds
 Resource pack custom sounds
 
 ## Example Full Weapon File
+```yalm
 weapon:
   name: "ak47"
   display-name: "&cAK-47"
@@ -143,3 +144,4 @@ weapon:
     shoot: "ak47.shoot"
     reload: "entity.armor_stand.place"
     empty: "entity.item.break"
+```
