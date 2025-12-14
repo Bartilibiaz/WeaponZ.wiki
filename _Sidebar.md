@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Installation](Installation)
+- [Installation](WeaponZ Installation)
 - [Weapon Configuration](Weapon-Configuration)
 - [Shooting System](Shooting-System)
 - [Recoil System](Recoil-System)
