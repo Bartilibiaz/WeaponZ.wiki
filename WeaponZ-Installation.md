@@ -78,12 +78,11 @@ Proper custom_model_data values matching your weapon .yml files
 
 **Example:**
 ```yalm
-mainhand:
+  mainhand:
     type: "WARPED_FUNGUS_ON_A_STICK"
 
     custom-model-data: 10
   
-  # Konfiguracja drugiej ręki (offhand)
   offhand:
     type: "WARPED_FUNGUS_ON_A_STICK"
 
@@ -96,15 +95,15 @@ mainhand:
 ## Step 5 – Server Settings (Recommended)
 
 Edit server.properties:
-
+```text
 allow-flight=true
-
+```
 
 Paper settings are usually fine by default, but for best results:
 
-Do not use aggressive anti-cheat
+>Do not use aggressive anti-cheat
 
-Disable plugins that modify combat or knockback
+>Disable plugins that modify combat or knockback
 
 ## Step 6 – Reloading Weapons
 
@@ -117,7 +116,7 @@ If supported:
 /weaponz reload
 
 
-⚠️ Hot reload is not guaranteed for all systems (raycast, recoil, explosion logic).
+>⚠️ Hot reload is not guaranteed for all systems (raycast, recoil, explosion logic).
 
 ## Step 7 – Verifying Installation
 
