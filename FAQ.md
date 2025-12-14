@@ -3,7 +3,7 @@
 This page answers the most common questions about WeaponZ.
 
 ## General
-❓ What Minecraft versions are supported?
+### ❓ What Minecraft versions are supported?
 
 WeaponZ officially supports:
 
