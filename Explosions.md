@@ -90,7 +90,7 @@ weapon:
 ```
 Notes & Limitations
 
-Explosions do not break blocks (if you have ```yalm destroy-blocks: false ```)
+Explosions do not break blocks (if you have ``` destroy-blocks: false ```)
 
 Damage is fully controlled by YML
 
